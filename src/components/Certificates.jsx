@@ -6,16 +6,11 @@ import { MoreVertical, X, Eye, ExternalLink, Download } from 'lucide-react'
 const certificatesData = [
   {
     id: 'bnsp-junior-web-programmer',
-    fileName: 'bnsp-junior-web-programmer.pdf',
-    previewImage: '/sertifikat-previews/bnsp-junior-web-programmer.webp',
     title: 'Sertifikasi Kompetensi: Pemrogram Web Pratama (Junior Web Programmer)',
     issuer: 'BNSP × LSP Teknologi Digital',
-    credentialId: '62090 2513 3 0187453 2026',
     dateText: 'Berlaku 3 Tahun • 30 Agu 2026',
     year: '2026',
     category: 'Web & Backend',
-    description:
-      'Sertifikat kompetensi resmi Badan Nasional Sertifikasi Profesi (BNSP) bidang Pengembangan Website kualifikasi Pemrogram Web Pratama (Junior Web Programmer) dengan No. Reg. TIK 1565 72142 2026.',
   },
   {
     id: 'dicoding-python',
@@ -319,7 +314,16 @@ export default function Certificates() {
         </div>
 
         <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5 w-full">
-          {filteredCerts.map((cert, index) => (
+          {filteredCerts.map((cert, index) => !cert.fileName ? (
+            <article
+              key={cert.id}
+              className="flex flex-col justify-center gap-3 rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900"
+            >
+              <p className="text-sm text-zinc-600 dark:text-zinc-400">{cert.issuer}</p>
+              <h3 className="font-bold text-zinc-900 dark:text-zinc-100">{cert.title}</h3>
+              <p className="text-xs text-zinc-600 dark:text-zinc-400">{cert.dateText}</p>
+            </article>
+          ) : (
             <motion.div
               key={cert.id}
               data-aos="fade-up"
