@@ -5,6 +5,19 @@ import { MoreVertical, X, Eye, ExternalLink, Download } from 'lucide-react'
 
 const certificatesData = [
   {
+    id: 'bnsp-junior-web-programmer',
+    fileName: 'bnsp-junior-web-programmer.pdf',
+    previewImage: '/sertifikat-previews/bnsp-junior-web-programmer.webp',
+    title: 'Sertifikasi Kompetensi: Pemrogram Web Pratama (Junior Web Programmer)',
+    issuer: 'BNSP × LSP Teknologi Digital',
+    credentialId: '62090 2513 3 0187453 2026',
+    dateText: 'Berlaku 3 Tahun • 30 Agu 2026',
+    year: '2026',
+    category: 'Web & Backend',
+    description:
+      'Sertifikat kompetensi resmi Badan Nasional Sertifikasi Profesi (BNSP) bidang Pengembangan Website kualifikasi Pemrogram Web Pratama (Junior Web Programmer) dengan No. Reg. TIK 1565 72142 2026.',
+  },
+  {
     id: 'dicoding-python',
     fileName: 'sertifikat_course_86_2223923_241026132911.pdf',
     previewImage: '/sertifikat-previews/sertifikat_course_86_2223923_241026132911.webp',
@@ -283,7 +296,7 @@ export default function Certificates() {
             Sertifikasi & Kredensial
           </h2>
           <p className="mt-3 text-sm sm:text-base text-zinc-600 dark:text-zinc-400 leading-relaxed">
-            Arsip sertifikat pelatihan resmi, kompetensi software engineering, dan kegiatan akademik. Klik berkas untuk melihat pratinjau dokumen asli atau mengunduh PDF.
+            Arsip sertifikasi BNSP, kompetensi software engineering, dan kegiatan akademik. Klik berkas untuk melihat pratinjau dokumen asli atau mengunduh PDF.
           </p>
         </div>
 
